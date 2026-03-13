@@ -1,0 +1,18 @@
+{
+  "pregnancy_products": [
+    {
+      "title": "Maternity Pillow",
+      "description": "Get better sleep.",
+      "link": "https://amazon.com/...your-affiliate-link",
+      "image_url": "https://example.com/pillow.jpg"
+    }
+  ],
+  "period_products": [
+    {
+      "title": "Heating Pad",
+      "description": "Relieve cramps fast.",
+      "link": "https://amazon.com/...your-affiliate-link",
+      "image_url": "https://example.com/pad.jpg"
+    }
+  ]
+}
