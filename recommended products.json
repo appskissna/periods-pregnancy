@@ -1,18 +1,80 @@
 {
   "pregnancy_products": [
     {
-      "title": "Maternity Pillow",
-      "description": "Get better sleep.",
-      "link": "https://amazon.com/...your-affiliate-link",
-      "image_url": "https://example.com/pillow.jpg"
+      "title": "Maternity Body Pillow",
+      "description": "U-shaped support for better sleep and back relief.",
+      "link": "https://www.amazon.com/s?k=maternity+body+pillow",
+      "image_url": "https://m.media-amazon.com/images/I/71X8k6v1f6L._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Anti-Stretch Mark Oil",
+      "description": "Natural Bio-Oil to keep skin hydrated and elastic.",
+      "link": "https://www.amazon.com/s?k=bio+oil+pregnancy",
+      "image_url": "https://m.media-amazon.com/images/I/71Rcs6900iL._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Prenatal Vitamin Gummies",
+      "description": "Essential DHA and Folic Acid with great taste.",
+      "link": "https://www.amazon.com/s?k=prenatal+multivitamin+gummies",
+      "image_url": "https://m.media-amazon.com/images/I/71X7Z+pZ+1L._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Baby Milestone Stickers",
+      "description": "Capture monthly growth and pregnancy progress.",
+      "link": "https://www.amazon.com/s?k=baby+milestone+stickers",
+      "image_url": "https://m.media-amazon.com/images/I/81pW5a6o+JL._AC_SL1500_.jpg"
     }
   ],
   "period_products": [
     {
-      "title": "Heating Pad",
-      "description": "Relieve cramps fast.",
-      "link": "https://amazon.com/...your-affiliate-link",
-      "image_url": "https://example.com/pad.jpg"
+      "title": "Menstrual Heat Patch",
+      "description": "12-hour wearable heat for subtle cramp relief.",
+      "link": "https://www.amazon.com/s?k=menstrual+heat+patches",
+      "image_url": "https://m.media-amazon.com/images/I/71uV8R+Ym9L._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Silicone Menstrual Cup",
+      "description": "Eco-friendly, reusable, and leak-proof comfort.",
+      "link": "https://www.amazon.com/s?k=soft+menstrual+cup",
+      "image_url": "https://m.media-amazon.com/images/I/61L-P6G-NKL._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Iron & Magnesium Support",
+      "description": "Helps reduce fatigue and muscle cramps during flow.",
+      "link": "https://www.amazon.com/s?k=iron+and+magnesium+supplements+for+women",
+      "image_url": "https://m.media-amazon.com/images/I/61S6hU5W5fL._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Cotton Period Underwear",
+      "description": "Washable leak-proof protection for heavy days.",
+      "link": "https://www.amazon.com/s?k=period+underwear+cotton",
+      "image_url": "https://m.media-amazon.com/images/I/61+9F1S-PML._AC_SL1500_.jpg"
+    }
+  ],
+  "partner_products": [
+    {
+      "title": "Wellness Gift Box",
+      "description": "A curated set of candles, teas, and bath salts.",
+      "link": "https://www.amazon.com/s?k=wellness+gift+box+for+women",
+      "image_url": "https://m.media-amazon.com/images/I/81+G1S+F+iL._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Electric Foot Massager",
+      "description": "Perfect for pregnancy swelling or period fatigue.",
+      "link": "https://www.amazon.com/s?k=electric+foot+massager+shiatsu",
+      "image_url": "https://m.media-amazon.com/images/I/81rY1S+F+iL._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Soothing Lavender Tea",
+      "description": "Relaxes the mind and body during difficult days.",
+      "link": "https://www.amazon.com/s?k=relaxing+lavender+tea",
+      "image_url": "https://m.media-amazon.com/images/I/81xG-Y3XfFL._AC_SL1500_.jpg"
+    },
+    {
+      "title": "Letter of Love Gift Jar",
+      "description": "Write 31 notes of support for her to read daily.",
+      "link": "https://www.amazon.com/s?k=love+notes+gift+jar",
+      "image_url": "https://m.media-amazon.com/images/I/71R2p9x2JFL._AC_SL1500_.jpg"
     }
   ]
 }
